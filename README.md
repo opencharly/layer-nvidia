@@ -90,8 +90,7 @@ disposable bed exists.
 - `charly.yml` — the candy manifest: the multi-distro package arms, the
   `LD_LIBRARY_PATH` environment, the Vulkan ICD wiring `plan:`, the `plan:`
   checks, the CDI host layer and its GPU bed, and the embedded `skill:` entity.
-- `CHANGELOG/` — per-CalVer release notes.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
